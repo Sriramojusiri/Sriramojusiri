@@ -1,5 +1,4 @@
-# Sriramoju-siri
-To display a custom README on my profile 
+# Sriramoju-siri 
 
 <div align="center">
 
